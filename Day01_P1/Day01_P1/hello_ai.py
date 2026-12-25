@@ -1,4 +1,4 @@
-from openai import OpenAI
+import openai
 from dotenv import load_dotenv
 import os
 
@@ -6,7 +6,7 @@ import os
 load_dotenv()
 
 # Create a client that communicates with Ollama
-client = OpenAI(
+client = openai.OpenAI(
     base_url=os.getenv("BASE_URL"),
     api_key=os.getenv("API_KEY")
 )

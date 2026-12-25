@@ -15,5 +15,3 @@ def create_embedding(content):
 
 
 
-
-

@@ -3,4 +3,4 @@ Weather forecasting predicts future atmospheric conditions.
 It uses temperature,
 humidity,
 wind speed,
-and pressure.
+and pressure , By the way Todays tempreture is 65 degree F. Happy Holiday Gautam.

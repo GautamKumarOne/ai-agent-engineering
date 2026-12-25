@@ -11,6 +11,9 @@ client = OpenAI(
     api_key=os.getenv("API_KEY")
 )
 
+
+
+
 # Send a question to the AI model
 response = client.chat.completions.create(
     model=os.getenv("MODEL"),

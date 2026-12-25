@@ -2,21 +2,20 @@ from openai import OpenAI
 from dotenv import load_dotenv
 import os
 
-# Load configuration
+# Load configuration from the .env file
 load_dotenv()
 
-# Create AI client
+# Create a client that communicates with Ollama
 client = OpenAI(
     base_url=os.getenv("BASE_URL"),
     api_key=os.getenv("API_KEY")
 )
 
 print("=" * 40)
-print("      My AI Assistant")
+print("My AI Assistant")
 print("=" * 40)
 
-while True:
-
+while True :
     user_input = input("\nYou : ")
 
     if user_input.lower() == "quit":
@@ -33,5 +32,5 @@ while True:
         ]
     )
 
-    print("\nAI :", response.choices[0].message.content)
-
+    # Display the response
+    print(response.choices[0].message.content)

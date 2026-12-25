@@ -7,7 +7,6 @@ client = OpenAI(
 
 
 text1 = "Python is a programming language."
-
 text2 = "Python is used for software development."
 
 embedding1 = client.embeddings.create(
